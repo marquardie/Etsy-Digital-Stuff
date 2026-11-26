@@ -2,3 +2,6 @@
 .idea/
 .venv/
 __pycache__/
+
+product-01/listing/_*.html
+product-01/listing/pages/
